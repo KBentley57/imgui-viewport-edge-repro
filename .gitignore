@@ -1,0 +1,8 @@
+/build*/
+/.cache/
+imgui.ini
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+imgui_viewport_edge_repro
